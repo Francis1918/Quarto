@@ -4,3 +4,13 @@ from .models.Bot import BotAI
 from .utils.logger import logger
 from .game.piece import Piece
 from .game.board import Board
+
+__all__ = [
+    'QuartoGame',
+    'go_quarto',
+    'play_games',
+    'BotAI',
+    'logger',
+    'Piece',
+    'Board'
+]

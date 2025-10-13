@@ -3,6 +3,8 @@ import sys
 from pathlib import Path
 from .Bot import BotAI
 
+__all__ = ['BotAI', 'load_bot_class']
+
 
 def load_bot_class(
     file_path: str | Path, class_name: str = "Quarto_bot"

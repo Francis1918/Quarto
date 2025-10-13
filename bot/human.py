@@ -3,7 +3,7 @@
 
 """
 Python 3
-26 / 05 / 2025
+26 / 05 / 2024
 @author: z_tjona
 
 "I find that I don't understand things unless I try to program them."
@@ -40,7 +40,7 @@ class Quarto_bot(BotAI):
             option = 0
         r, c = valid_moves[option]
         selected_piece = game.storage_board.get_piece(r, c)
-        logger.debug(f"RandomBot selected piece: {selected_piece} from storage.")
+        logger.debug(f"{self.name} selected piece: {selected_piece} from storage.")
         return selected_piece
 
     def place_piece(
@@ -62,6 +62,6 @@ class Quarto_bot(BotAI):
             option = 0
         position: tuple[int, int] = valid_moves[option]  # type: ignore
         logger.debug(
-            f"RandomBot placed piece {piece} at position {position} on the game board."
+            f"{self.name} placed piece {piece} at position {position} on the game board."
         )
         return position
